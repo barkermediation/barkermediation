@@ -1,11 +1,42 @@
-<div align="center">
+# Barker Mediation Services
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An authentic, responsive branded homepage for **Barker Mediation Services**, an accredited UK family mediation service.
 
-  <h1>Built with AI Studio</h2>
+## 🚀 Features
+- **Accredited UK Family Mediation Guidance**: Comprehensive information on Divorce Mediation, Financial Mediation, Grandparent Access, and Parenting Plans.
+- **MIAM to Consent Order 5-Step Process**: Interactive roadmap detailing the mediation journey.
+- **Mediation vs Court Comparison**: Clear breakdown of costs, timeframes, emotional impact, and control.
+- **Children First Focus**: Guidance on child-centred mediation and stability.
+- **Direct Phone Contact**: Integration for UK enquiries (`03300 100 151`).
+- **Modern Responsive UI**: Built with React, Tailwind CSS, Lucide Icons, and refined typography (*Lora* and *Plus Jakarta Sans*).
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🛠️ Tech Stack
+- **Framework**: React 19 + TypeScript
+- **Bundler**: Vite
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 📦 Getting Started Locally
 
-</div>
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/designayshunes/barkermediation.git
+   cd barkermediation
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. Open `http://localhost:3000` (or `http://localhost:5173`) in your browser.
+
+## 📜 Official Links
+- **Website**: [https://barker-mediation.com/](https://barker-mediation.com/)
+- **About**: [https://barker-mediation.com/about/](https://barker-mediation.com/about/)
+- **Contact**: [https://barker-mediation.com/contact-us/](https://barker-mediation.com/contact-us/)
